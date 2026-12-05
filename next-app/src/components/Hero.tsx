@@ -414,7 +414,7 @@ export default function Hero() {
           <div>
             <h1 className="font-display font-medium leading-[1.02] tracking-tight text-[42px] md:text-[clamp(34px,4.4vw,58px)] text-ink mb-3">
               Leave the hard work<br /> to us.
-              <span className="italic"> Enjoy the confort of a clean home. </span>
+              <span className="italic"> Enjoy the comfort of a clean home. </span>
             </h1>
             <p className="text-[10.5px] md:text-[11px] font-bold uppercase tracking-[0.2em] text-ink mb-2">
               PROFESSIONAL CLEANING SERVICES

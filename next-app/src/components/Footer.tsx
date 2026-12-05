@@ -52,7 +52,7 @@ export default function Footer() {
             </li>
             <li>
               <a
-                href="https://www.instagram.com/wcleaningsolutions/"
+                href="https://www.instagram.com/wcleaningsolutions1/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 hover:text-rose-dark transition"
